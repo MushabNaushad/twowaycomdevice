@@ -1,0 +1,3 @@
+0.006 flowgraph started (start 1 of this session)
+0.680 bridge client ev=connect peer=127.0.0.1:48040 n=1
+313.934 flowgraph stopped

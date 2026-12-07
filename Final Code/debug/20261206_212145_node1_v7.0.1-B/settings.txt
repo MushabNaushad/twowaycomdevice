@@ -1,0 +1,51 @@
+# CDP link 7.0.1-B settings - MAC of v6.9.3: window Block ACK (16-bit bitmap), 256 B first preamble, 64 B inside bursts, a duplicate after 4 retries
+# KEY = VALUE, one per line. This file wins over environment variables; --set KEY=VALUE wins over it.
+# Both PCs should use the same file for a fair test (the radio settings must match).
+
+# ---- Radio
+CDP_FREQ = 2490e6    # carrier frequency, Hz (TX and RX). Both PCs must use the same
+CDP_TX_ATT = 20    # TX attenuation, dB (0 = full power; more = weaker). 20 dB was the clean setting
+CDP_RX_GAIN = 64    # RX manual gain, dB (Pluto 0..71)
+# CDP_SAMP_RATE = 1e6    # sample rate, S/s (4 samples/symbol: 1e6 -> 250 kbit/s BPSK on the air)
+
+# ---- MAC access
+CDP_MAC_P = 0.2    # p-persistence: chance to start a backoff in a free slot (0.05..1)
+CDP_MAC_SLOT = 0.02    # slot time, s
+CDP_MAC_SIFS = 0.012    # gap before the Block ACK, s (B ships 0.012: RX of the sender is back on)
+# CDP_MAC_DIFS = 0    # wait after the channel went free, s (0 = auto: SIFS + TURN + 2 slots = 30 ms in A, 41 ms in B; a value > 0 replaces it)
+# CDP_MAC_TURN = 0.025    # TX/RX turnaround allowance in the NAV / Block ACK wait, s
+# CDP_MAC_TXOP = 0.25    # longest burst (TXOP), s
+# CDP_MAC_CWMIN = 15    # smallest contention window, slots
+# CDP_MAC_CWMAX = 63    # largest contention window, slots
+# CDP_MAC_KMAX = 5    # backoff stages (CW doubles per failed burst up to CWMAX)
+
+# ---- ARQ
+CDP_ARQ_M = 4    # frames per burst (M)
+CDP_ARQ_N = 16    # selective-repeat window (N frames)
+CDP_MAC_RETRY = 7    # retries per frame before it is dropped
+CDP_MAC_BA_TO = 0.070    # Block ACK timeout after the burst, s
+
+# ---- ARQ (B only)
+CDP_MAC_PRE1 = 256    # preamble of the first frame of a transmission, bytes
+CDP_MAC_PRE_IN = 64    # preamble of frames 2..M inside a burst, bytes
+CDP_MAC_DUP_AFTER = 4    # send a frame twice once it was retried this often (0 = never)
+CDP_MAC_WBA = 1    # 1 = window Block ACK (16-bit bitmap of the window), 0 = per-burst bitmap
+CDP_MAC_UNK_LAST = 0    # 1 = frames whose Block ACK was lost go after new frames (v7.0.1), 0 = resent first
+
+# ---- Bridge
+# CDP_MSS = 1000    # segment size of a message, bytes (one segment = one MAC frame)
+# CDP_INFLIGHT = 32    # segments handed to the MAC before their ACK
+# CDP_MSG_STALL = 60    # a message without progress for this long fails, s
+# CDP_UDP_QUEUE = 32    # datagrams waiting at the MAC per destination
+
+# ---- App
+# CDP_PRESENCE_S = 5    # presence broadcast period, s
+# CDP_ENCRYPT = 1    # 1 = encrypt chat items once the peer's key is known
+# CDP_XZ_MIN = 16384    # documents / files at least this long are xz-compressed (0 = never)
+# CDP_XZ_LEVEL = 6    # xz preset 0..9
+# TL_IMG_MAX_PX = 800    # images are scaled to at most this many pixels per side
+# TL_IMG_QUALITY = 70    # JPEG quality of sent images
+# CDP_FAST = 1    # 1 = use the C++ kernels (cdp_fast) when they build
+
+# ---- Test run
+# CDP_RUN_NOTE =     # free text saved with the logs (e.g. 'A, 2 m, line of sight')

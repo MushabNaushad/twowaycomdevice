@@ -1,0 +1,24 @@
+0.006 flowgraph started (start 1 of this session)
+0.640 bridge client ev=connect peer=127.0.0.1:58602 n=1
+132.631 csma late Block ACK burst 86 from 131 bitmap 1000
+148.618 csma retry_drop dst=131 seq=316 retries=7 app_ref=372532764 app_seg=216
+148.619 bridge seg_resend mid=372532764 seg=216 why=dropped resent=1 acked=224 segs=1997
+153.439 csma late Block ACK burst 125 from 131 bitmap 1100
+159.790 csma retry_drop dst=131 seq=356 retries=7 app_ref=372532764 app_seg=216
+159.791 bridge seg_resend mid=372532764 seg=216 why=dropped resent=2 acked=270 segs=1997
+169.695 csma retry_drop dst=131 seq=403 retries=7 app_ref=372532764 app_seg=216
+169.695 bridge seg_resend mid=372532764 seg=216 why=dropped resent=3 acked=316 segs=1997
+178.029 csma retry_drop dst=131 seq=450 retries=7 app_ref=372532764 app_seg=216
+186.959 csma retry_drop dst=131 seq=497 retries=7 app_ref=372532764 app_seg=216
+196.110 csma retry_drop dst=131 seq=544 retries=7 app_ref=372532764 app_seg=216
+205.305 csma retry_drop dst=131 seq=591 retries=7 app_ref=372532764 app_seg=216
+215.988 csma retry_drop dst=131 seq=638 retries=7 app_ref=372532764 app_seg=216
+226.765 csma retry_drop dst=131 seq=685 retries=7 app_ref=372532764 app_seg=216
+236.845 csma retry_drop dst=131 seq=732 retries=7 app_ref=372532764 app_seg=216
+239.597 csma late Block ACK burst 271 from 131 bitmap 1100
+246.602 csma retry_drop dst=131 seq=779 retries=7 app_ref=372532764 app_seg=216
+255.699 csma retry_drop dst=131 seq=826 retries=7 app_ref=372532764 app_seg=216
+264.858 csma retry_drop dst=131 seq=873 retries=7 app_ref=372532764 app_seg=216
+275.089 csma retry_drop dst=131 seq=920 retries=7 app_ref=372532764 app_seg=216
+283.392 csma retry_drop dst=131 seq=967 retries=7 app_ref=372532764 app_seg=216
+289.945 flowgraph stopped

@@ -1,0 +1,7 @@
+t,dir,peer,id,kind,name,bytes,ref,dur_s,kBps,age_s,res,size,xz,enc
+16.058,tx,131,f75933c8c8,text,,115,2101957393,,,,queued,2,,1
+17.435,tx,131,f75933c8c8,text,,115,2101957393,1.377,0.08,,sent,2,,1
+120.009,rx,131,2eb9ab264e,file,cdp_link_v7.1.0-B.zip,507891,,,,80.061,received,507733,,1
+149.949,tx,131,cf391caf31,doc,v7.0.0_cdp_link.grc,64987,2101957420,,,,queued,318885,64824,1
+160.989,tx,131,cf391caf31,doc,v7.0.0_cdp_link.grc,64987,2101957420,11.04,5.89,,sent,318885,64824,1
+189.203,rx,131,0e8ecef253,doc,v7.0.0_cdp_link.grc,64200,,,,10.474,received,315782,64036,1

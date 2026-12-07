@@ -1,0 +1,17 @@
+    0.000 session folder /home/mushabmna/Downloads/CDP finals/cdp_link_v7.0.1-B_2450MHz/cdp_link_v7.0.1-B/debug/20261206_212145
+    2.192 start: node 1; the other nodes are found by their presence messages; logs in /home/mushabmna/Downloads/CDP finals/cdp_link_v7.0.1-B_2450MHz/cdp_link_v7.0.1-B/debug/20261206_212145_node1_v7.0.1-B
+    2.202 encryption key pair ready, fingerprint 5EDC-2532-941C-83A3 (/home/mushabmna/.config/cdp_link/identity.json)
+    2.215 started flowgraph (pid 28704): /usr/bin/python -u '/home/mushabmna/Downloads/CDP finals/cdp_link_v7.0.1-B_2450MHz/cdp_link_v7.0.1-B/cdp_link.py' - its output: this terminal and /home/mushabmna/Downloads/CDP finals/cdp_link_v7.0.1-B_2450MHz/cdp_link_v7.0.1-B/debug/20261206_212145_node1_v7.0.1-B/flowgraph.log
+    2.225 link: no flowgraph on tcp://127.0.0.1:5100 yet (press Run in GRC)
+    2.422 C++ kernels for the flowgraph: ready (0.1 s)
+    2.516 voice: sounddevice
+    6.228 link: connected to the flowgraph (node 1, mss 1000, window 16)
+   10.954 node 131 (fedora) joined: new chat
+   11.027 node 131: public key 4C3B-243B-2DBA-B189
+  149.722 xz v7.0.0_cdp_link.grc: 318885 B -> 64824 B (20 %) in 0.2 s
+  210.000 started game (pid 29948): /usr/bin/python -u '/home/mushabmna/Downloads/CDP finals/cdp_link_v7.0.1-B_2450MHz/cdp_link_v7.0.1-B/cdp_game.py' - its output: /home/mushabmna/Downloads/CDP finals/cdp_link_v7.0.1-B_2450MHz/cdp_link_v7.0.1-B/debug/20261206_212145_node1_v7.0.1-B/game.log
+  318.978 shutdown requested (control socket)
+  318.979 closing everything
+  319.011 stopped game (exit -15)
+  319.733 link: flowgraph connection closed
+  320.127 stopped flowgraph (exit 0)

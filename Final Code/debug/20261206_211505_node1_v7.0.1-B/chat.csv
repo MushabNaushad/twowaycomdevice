@@ -1,0 +1,15 @@
+t,dir,peer,id,kind,name,bytes,ref,dur_s,kBps,age_s,res,size,xz,enc
+85.752,tx,131,701d11a0cd,text,,115,1527343205,,,,queued,2,,1
+86.454,tx,131,701d11a0cd,text,,115,1527343205,0.703,0.16,,sent,2,,1
+88.994,rx,131,7ca209f62b,text,,114,,,,0.281,received,2,,1
+90.974,rx,131,23e6d69c00,text,,118,,,,0.382,received,5,,1
+91.973,rx,131,ea9587f1e9,text,,120,,,,0.239,received,7,,1
+92.949,rx,131,df98262e27,text,,116,,,,0.122,received,3,,1
+93.808,tx,131,7bd01ff5de,doc,cdp_crypto.py,9362,1527343208,,,,queued,9215,,1
+94.994,tx,131,7bd01ff5de,doc,cdp_crypto.py,9362,1527343208,1.187,7.89,,sent,9215,,1
+95.211,rx,131,3aabd2c500,text,,118,,,,1.5,received,5,,1
+102.383,tx,131,6d04185990,doc,cdp_link_epy_csma.py,23396,1527343210,,,,queued,95678,23232,1
+106.426,tx,131,6d04185990,doc,cdp_link_epy_csma.py,23396,1527343210,4.042,5.79,,sent,95678,23232,1
+116.938,tx,131,de9f51034a,doc,v7.0.0_cdp_link.grc,64988,1527343214,,,,queued,318885,64824,1
+126.874,tx,131,de9f51034a,doc,v7.0.0_cdp_link.grc,64988,1527343214,9.936,6.54,,sent,318885,64824,1
+192.186,tx,131,b0c81c5bab,image,elden-ring-7680x4321-22765.jpg,1996139,1527343230,,,,queued,1995970,,1

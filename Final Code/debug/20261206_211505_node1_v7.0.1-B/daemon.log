@@ -1,0 +1,16 @@
+    0.000 session folder /home/mushabmna/Downloads/CDP finals/cdp_link_v7.0.1-B_2450MHz/cdp_link_v7.0.1-B/debug/20261206_211505
+   76.280 start: node 1; the other nodes are found by their presence messages; logs in /home/mushabmna/Downloads/CDP finals/cdp_link_v7.0.1-B_2450MHz/cdp_link_v7.0.1-B/debug/20261206_211505_node1_v7.0.1-B
+   76.291 encryption key pair ready, fingerprint 5EDC-2532-941C-83A3 (/home/mushabmna/.config/cdp_link/identity.json)
+   76.311 started flowgraph (pid 27226): /usr/bin/python -u '/home/mushabmna/Downloads/CDP finals/cdp_link_v7.0.1-B_2450MHz/cdp_link_v7.0.1-B/cdp_link.py' - its output: this terminal and /home/mushabmna/Downloads/CDP finals/cdp_link_v7.0.1-B_2450MHz/cdp_link_v7.0.1-B/debug/20261206_211505_node1_v7.0.1-B/flowgraph.log
+   76.327 link: no flowgraph on tcp://127.0.0.1:5100 yet (press Run in GRC)
+   76.575 C++ kernels for the flowgraph: ready (0.1 s)
+   76.581 voice: sounddevice
+   80.330 link: connected to the flowgraph (node 1, mss 1000, window 16)
+   82.207 node 131 (fedora) joined: new chat
+   82.286 node 131: public key 4C3B-243B-2DBA-B189
+  102.319 xz cdp_link_epy_csma.py: 95678 B -> 23232 B (24 %) in 0.1 s
+  116.724 xz v7.0.0_cdp_link.grc: 318885 B -> 64824 B (20 %) in 0.2 s
+  370.059 link: flowgraph connection closed
+  371.059 link: no flowgraph on tcp://127.0.0.1:5100 yet (press Run in GRC)
+  398.017 closing everything
+  398.018 stopped flowgraph (exit -6)
